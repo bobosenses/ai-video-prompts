@@ -1,6 +1,6 @@
 # 动漫
 
-共 19 条。
+共 20 条。
 
 ## 2026-10-25（2）
 
@@ -1267,3 +1267,47 @@
 > CONTINUITY
 > 
 > Only the father and son appear in the scene. The enormous dragon exists solely as the child’s shadow and always mirrors his movements. Keep the characters’ appearance, clothing, and proportions consistent throughout. Once the Viking hangs his axe and shield beside the entrance, they remain there until the end. The boy keeps the same toy sword throughout the scene.
+
+## 2026-11-29（1）
+
+### ⭐ 面包还是热的（20 秒）
+
+- **工具**：MAGI-2 · **时长**：20 秒
+- **作者**：@Iancu_ai · [原帖](https://x.com/Iancu_ai/status/2126691282341015925)
+- **按日归档**：[by-date/2026-11-29.md](../by-date/2026-11-29.md)
+- **概要**：穿运动服、拎着面包袋的懒散英雄，在云上屋顶用一拳打飞杀气腾腾的对手，然后确认面包还是热的。20 秒日式作画格斗，需上传英雄、对手与天台三张参考图。
+
+> MAGI-2, 20s, 1080p, 16:9, audio on. 3 refs: image 1 = hero sheet, image 2 = rival sheet, image 3 = rooftop location.
+> 
+> INPUT MAPPING:
+> image 1 = HERO, character sheet. Adult man about 25, plain simple design drawn with few lines and flat colours: messy short black hair, sleepy half lidded eyes, bored deadpan face, faded navy tracksuit jacket with one white stripe down each sleeve, white t shirt, navy tracksuit trousers, grey rubber sandals with white socks, a small brown paper bread bag in one hand. His gag face is the top close up: tiny solid black dot eyes and a flat line mouth. His serious face is the bottom close up.
+> image 2 = RIVAL, character sheet. Adult lean martial artist about 24: wild spiky dark crimson hair fading to black, swept back with shaved sides, a thin scar across the nose, golden eyes, cocky grin with sharp canines, torn sleeveless dark crimson martial arts top with a long plain black sash, wide black martial arts trousers, white bandage wraps on forearms and fists, bare feet.
+> image 3 = WORLD: old apartment rooftops above a sea of clouds, round water tanks, laundry lines, rusty railings. It governs the rooftop location and light.
+> 
+> STYLE: modern Japanese action anime, high budget fight episode, clean cel shading, sharp line work, dynamic sakuga animation with smears, afterimages and impact frames, painted backgrounds, warm sunset light. No film grain, no noise. 16:9.
+> 
+> CONTRAST: the HERO is always drawn simple with few lines and flat colours; in his deadpan shots his face is the gag style with tiny dot eyes and a flat line mouth. The RIVAL is always drawn with dense detailed muscle anatomy and heavy hatched shadows.
+> 
+> FORMAT: fast cut anime fight, about 18 cuts in 20 seconds, every cut changes the angle and shot size: extreme wide, low angle, overhead, extreme close up, fist and foot macro.
+> 
+> 0.0s to 1.5s: extreme wide shot at sunset, the RIVAL crouches on top of a round water tank on a rooftop above the clouds, sash fluttering. Sound: wind.
+> 1.5s to 3.0s: close up of the RIVAL, cocky grin with sharp canines, he says "So you're the guy who beat everyone?"
+> 3.0s to 4.0s: medium shot of the HERO standing on the roof holding the bread bag, gag face with dot eyes, he says flatly "...Who?"
+> 4.0s to 6.0s: the RIVAL dashes in and throws a flowing chain of rapid strikes with afterimages and speed lines; the HERO dodges every single hit by tilting his head or leaning just a few centimetres at the last moment, never looking at the RIVAL, still chewing bread, totally relaxed.
+> 6.0s to 7.0s: macro of the RIVAL's bare foot slamming down, the concrete cracking.
+> 7.0s to 9.0s: the RIVAL spins into a huge roundhouse kick; the HERO blocks it with one finger without looking, a shockwave ring blasts outward and every laundry line on the roof whips away.
+> 9.0s to 10.0s: the RIVAL leaps back and wipes blood from his lip with the back of his hand, his grin turns furious.
+> 10.0s to 12.0s: low angle, the RIVAL charges his strongest technique, both arms wrapped in swirling red energy, the water tank behind him crumpling from the pressure. Sound: rising roar.
+> 12.0s to 13.0s: close up of the HERO, gag face with dot eyes, he sighs "Bread's getting cold."
+> 13.0s to 14.0s: sudden style switch: extreme close up of the HERO's face now drawn in full serious detail for the first time, sharp focused eyes, heavy shadows, hair lifting in the wind. Sound: silence, one heartbeat.
+> 14.0s to 15.0s: macro of the HERO's fist pulling back, wind spiralling into it.
+> 15.0s to 16.5s: ONE PUNCH. Impact frame flashing white with bold black and red lines, the RIVAL is blasted off the rooftop and flies away, and behind him the sea of clouds is split wide open in a huge straight gap to the horizon. Sound: one enormous boom, then silence.
+> 16.5s to 18.0s: far below the clouds, down on the ground: the RIVAL lies flat on his back in a deep crater smashed into the asphalt in the middle of a city road between tall apartment buildings, broken road chunks around him, dust settling, a stopped small car and traffic cones nearby, a street lamp bent over. Still smiling, he wheezes "...Who ARE you?"
+> 18.0s to 20.0s: back on the rooftop, the HERO, gag face with dot eyes again, peeks into the bread bag, a curl of steam rises; he says "Still warm." and slouches away.
+> 
+> AUDIO: fast percussive fight score with whooshes and hits, near silence before the punch, one huge impact. Dialogue in English: the RIVAL a cocky rough young male voice, the HERO a flat bored young male voice, lips synced.
+> EXCLUDED: no readable text, letters, numbers or symbols anywhere, including on clothing, cars and signs, no subtitles, no watermark, no weapons, no pedestrians, no extra characters.
+> 
+> Frame rule: Japanese TV hand-drawn animation, limited animation on threes, lines move in skipped frames, no CG smooth interpolation, no smooth motion.
+> 
+> Style anchor: Japanese TV anime look, key-animation aesthetic, limited animation on threes, motion with skipped frames, visible jumps between frames, low frame rate hand-drawn feel, no fluid motion, keep the skipped-frame feel, rough hand-drawn lines, uneven ink, outline weight that changes sharply, lines that suddenly thicken at joints and hair tips, sketch lines and overlapping lines left in on purpose, raw pencil-sketch strokes, shaky broken lines left unpolished, flat cel color mixed with hatched shadows, cross-hatching around the eyes and jaw, hard-edged shadow shapes, stacked ink lines in the darks.

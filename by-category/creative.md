@@ -1,6 +1,6 @@
 # 创意趣味
 
-共 51 条。
+共 52 条。
 
 ## 2026-10-24（1）
 
@@ -2064,3 +2064,69 @@
 > 
 > NEGATIVE CONSTRAINTS
 > No text on screen, no subtitles, no captions, no readable text anywhere, no logos, no brand names on the van, jacket, cap, boxes, labels or TV box, no watermarks. No music. No slow motion. No extra characters. No boxes falling and breaking. No injury. No superpowers, no magic, no glowing effects. No duplicate granny, no second courier. No live-action look, no realistic humans.
+
+## 2026-11-29（1）
+
+### ⭐ 黑五后的驯鹿（15 秒）
+
+- **工具**：Seedance 2.5 · **时长**：15 秒
+- **作者**：@Primee32 · [原帖](https://x.com/Primee32/status/2126638112960925907)
+- **按日归档**：[by-date/2026-11-29.md](../by-date/2026-11-29.md)
+- **概要**：黑五刚过，吃撑的驯鹿套不上肚带；精灵们拼命勒紧后皮带崩开，圣诞老人自己的腰带扣也飞进雪里。15 秒 3D 动画喜剧。
+
+> FORMAT
+> 15-second native video, 9:16 vertical, 6 shots, real-time speed, no slow motion. 3D animated family-feature style: soft global illumination, warm rim light, stylized expressive faces with big eyes, rich detailed textures of fur, leather, wood, snow, felt, wrapping paper and string lights. Cinematic animated short, smooth character animation with strong comedic timing and big readable action. Every frame is rich and full of detail, no empty areas.
+> 
+> REALISM
+> Stylized 3D animation with grounded physics and believable anatomy: real weight and momentum. The leather belt stretches, each buckle snaps off and flies in one clear arc and lands in the snow with weight. The sleigh slides down the snowy slope on its runners, it never flies. Snow falls softly the whole video. The northern lights move slowly in the sky. No magic on characters or the sleigh.
+> 
+> CHARACTERS
+> CHUBBY REINDEER: a real reindeer with normal reindeer anatomy and proportions, standing on all four legs the entire video, never on two legs. Shoulder height 1.2 m, normal-length slim legs with hooves, normal long reindeer neck and head, full branching antlers, light brown fur, cream underside, normal dark nose, big expressive cartoon eyes, a red knitted scarf. The ONLY thing that is big is his belly: a round, soft, well-fed belly that hangs low under his body and wobbles when he walks. He is a little too fat, not a giant ball. Clumsy, guilty, deadpan. Can talk.
+> FOUR SLIM REINDEER: fit, slim adult reindeer with the same normal anatomy, dark brown fur, red harness straps with small gold bells, harnessed in two pairs in front of the sleigh, they never talk.
+> SANTA: classic round jolly Santa Claus with a big round belly, rosy cheeks, a fluffy white beard with cookie crumbs in it, small gold-rimmed round glasses, bushy white eyebrows, red suit with white fur trim, a wide black belt with a big shiny gold buckle, black boots, red hat with a white pompom. Very expressive face, cheeky grin, impatient. Holds the reins and a round cookie tin with no text.
+> ELF 1: small elf, green tunic, red pointy hat with a bell on the tip, striped red and white stockings, pointy shoes, about as tall as the reindeer's shoulder.
+> ELF 2: small elf, red tunic, green pointy hat, striped green and white stockings, pointy shoes, same height as ELF 1.
+> BACKGROUND ELVES: a few tiny elves far in the background carrying gifts, pushing a small wheelbarrow of presents, working behind the workshop windows. They stay far away, never come close, never interact with the main characters.
+> No other characters.
+> 
+> ENVIRONMENT
+> North Pole yard at night, deep fresh snow, soft snowfall, cold blue night with warm golden light everywhere.
+> SKY: deep blue starry sky with soft green and purple northern lights slowly waving above the workshop.
+> WORKSHOP (background on the LEFT half): a huge three-storey wooden workshop with a steep snow-covered roof, long icicles hanging from the eaves, smoke curling from two brick chimneys, rows of small round windows glowing warm yellow with tiny elves working at tables inside, a big arched double door half open with warm light spilling onto the snow, a giant green wreath with a red bow above the door, garlands of fir branches and red bows along the balconies, colourful string lights outlining the roof.
+> YARD (middle ground): old iron lamp posts with warm lanterns along a shovelled path, a carved wooden signpost with arrows and no letters, a wooden fence with string lights and snow on top, small fir trees decorated with lights and red baubles, a smiling snowman with a carrot nose, coal buttons and a striped scarf, stacks of wrapped gifts in red, green, gold and blue paper with satin ribbons piled near the workshop door, a small wooden elf sled loaded with presents, a wheelbarrow of gifts, wooden crates of carrots and a bucket of hay near the stall.
+> STALL (frame LEFT, middle ground): a cozy small wooden reindeer stall with a snowy roof, a wreath on its door, a lantern hanging by the entrance, hay spilling out, a wooden trough, and a few plain paper shopping bags with no text and no logos piled next to it, one bag tipped over with crumpled tissue paper.
+> SLEIGH (frame RIGHT, middle ground): big red wooden sleigh with curly gold trim and gold runners, a red velvet seat, a warm plaid blanket, loaded high with a mountain of wrapped gifts and a big red sack, a lantern hanging at the back corner. No text on anything. It stands at a diagonal, its front pointing away from the camera toward the back right, at the top of a gentle snowy slope that goes down toward the back right between snowy fir trees with lights.
+> HARNESS: the four slim reindeer stand in two pairs in front of the sleigh, further from the camera, toward the back right. One EMPTY side harness spot is BESIDE the rear pair, on the side closest to the camera, next to the front corner of the sleigh, NOT in the sleigh's path: a brown leather belly belt with a gold buckle, lying open on the snow, attached by a strap to the harness.
+> FOREGROUND: snow-covered bushes, a few scattered candy canes stuck in the snow, hoof prints and elf footprints in the snow.
+> FIXED GEOGRAPHY: stall on frame LEFT, sleigh and team on frame RIGHT pointing into the depth of the frame, workshop in the background on the left, slope going away toward the back right.
+> 
+> TIMELINE
+> 0.0-2.5 Shot 1, wide: already in motion, the CHUBBY REINDEER walks on all four legs out of the stall on frame left toward the sleigh, his low belly swinging from side to side, chewing a cookie, crumbs falling. The shopping bags by the stall. SANTA sits in the loaded sleigh, half turned back toward the reindeer, a cookie in his mouth and the cookie tin in his lap, and waves him on impatiently. The four slim reindeer harnessed in front. The two ELVES wait at the empty side harness spot.
+> 2.5-5.0 Shot 2, medium shot from the side: the CHUBBY REINDEER stands on four legs in the side harness spot. The ELVES wrap the leather belt under and around his belly from both sides, each pulling one end, the ends stay 10 cm apart and cannot meet. The ELVES strain, faces red.
+> 5.0-7.5 Shot 3, medium shot, the workshop windows glowing behind: ELF 1 climbs onto the CHUBBY REINDEER's back and pulls the belt end up with both hands, ELF 2 pushes his belly in with his shoulder. The reindeer sucks his belly in, cheeks puffed, eyes bulging. At 6.6 the buckle clicks shut. Both ELVES throw their arms up in triumph.
+> 7.5-10.0 Shot 4, wide: the CHUBBY REINDEER slowly breathes out. At 8.0 his belly pushes out, the buckle snaps open with a ping, the belt flops down onto the snow and the gold buckle flies in one arc and knocks ELF 2's hat off, then lands in the snow at the reindeer's front hooves. At 8.6 SANTA, now facing forward, flicks the reins. The four slim reindeer pull and the sleigh slides past the CHUBBY REINDEER and away down the slope toward the back right, without him.
+> 10.0-12.0 Shot 5, medium shot of SANTA in the moving sleigh from the side: the sleigh jerks forward, SANTA rocks back in his seat laughing, his belly bounces, and with the same ping his own big gold belt buckle pops off and flies backward out of the sleigh in one arc. SANTA does not notice and keeps laughing.
+> 12.0-15.0 Shot 6, medium shot of the CHUBBY REINDEER standing on four legs, the workshop and northern lights behind, ELF 1 still on his back, ELF 2 holding his hat: at 12.3 SANTA's gold buckle drops into the snow right next to the reindeer's buckle with a soft thud. The reindeer looks down at the two buckles side by side, then slowly turns his head to the camera, deadpan, and says his line. Hard cut at 15.0.
+> 
+> CAMERA
+> Shot 1: wide, steady, the whole yard visible, SANTA clearly readable in the sleigh. Shots 2 and 3: medium, steady, side view from the camera side. Shot 4: wide, steady, the sleigh moves away into the depth of the frame. Shot 5: medium, camera moving alongside the sleigh, SANTA large in frame. Shot 6: medium, slow push-in on the reindeer's face. Straight cuts only, no transitions, no zoom effects.
+> 
+> AUDIO & DIALOGUE
+> Quiet snowy night, soft wind, faint hammering and cheerful work sounds from the workshop, distant jingle bells, crunch of snow under hooves, cookie crunching. Leather creaking and stretching, the elves grunting. A click of the buckle at 6.6, the elves cheering. A loud ping at 8.0, a soft bonk of the buckle hitting the hat. Sleigh bells and the hiss of runners on snow. A second identical ping in Shot 5. A soft thud of the buckle in the snow at 12.3. Silence, then soft wind. No music.
+> 1.0-1.8 SANTA (mouth full, impatient): "Hurry up, big guy!"
+> 3.4-4.0 ELF 1 (straining): "Suck it in!"
+> 8.8-9.5 SANTA (cheerful, facing forward): "Ho ho, let's go!"
+> 10.6-11.4 SANTA (laughing, not noticing): "Ho ho ho!"
+> 13.4-14.6 CHUBBY REINDEER (deadpan, to camera): "Black Friday was a trap."
+> 
+> CONTINUITY
+> Exact event order: reindeer walks out chewing, Santa waves him on, belt under his belly, ends do not meet, elf on his back, elf pushes, he sucks in, buckle clicks, elves cheer, he breathes out, his buckle pings off and knocks the hat off, Santa flicks the reins, sleigh slides past him and away, Santa's buckle pops off in the moving sleigh, Santa's buckle lands next to the reindeer's buckle, reindeer looks at both, looks at the camera, line. Each buckle snaps off once. The sleigh leaves once and does not come back. The reindeer stays on all four legs the whole video. ELF 1 stays on the reindeer's back from Shot 3 to the end. ELF 2 holds his hat in Shot 6. The workshop, stall, snowman, lamp posts and gift piles stay in the same places in every shot. Snow keeps falling.
+> HARD MOMENTS:
+> Body (whole video): the CHUBBY REINDEER MUST keep normal reindeer anatomy, four legs, long legs and neck, only a round low belly. MUST NOT become a ball, MUST NOT stand on two legs, MUST NOT be bigger than the sleigh.
+> Belt (2.5-5.0): the belt ends MUST stay visibly apart.
+> Snap (8.0-8.5): the buckle MUST visibly snap open and fly. The reindeer MUST stay standing.
+> Sleigh (8.6-10.0): the sleigh MUST slide on the snow on its runners, past him, not through him. MUST NOT fly.
+> Santa's buckle (10.0-12.3): it MUST be the same gold buckle from Santa's belt, fly backward once and land next to the reindeer's buckle. Santa's trousers stay on.
+> 
+> NEGATIVE CONSTRAINTS
+> No text on screen, no subtitles, no captions, no readable text anywhere, no letters on the signpost, the cookie tin or the bags, no logos or brand names anywhere, no watermarks. No music. No slow motion. No giant round ball-shaped reindeer, no reindeer standing on hind legs, no oversized reindeer. No red glowing nose. No flying sleigh, no magic sparkles, no glowing trails, no magical glow on characters or the sleigh. No injury. No duplicate main reindeer, Santa or main elves. No empty plain backgrounds. No live-action look, no realistic humans.
