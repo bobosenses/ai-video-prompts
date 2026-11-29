@@ -1,6 +1,6 @@
 # 动作
 
-共 34 条。
+共 35 条。
 
 ## 2026-10-24（1）
 
@@ -2352,3 +2352,92 @@
 > 
 > NEGATIVE CONSTRAINTS:
 > No cartoon look, no extra limbs or fingers, no stiff, wooden or robotic motion, no sliding feet, no frozen faces, no jitter, no flicker, no objects appearing or vanishing, no repeated hits, no TTS voices, no audio desync, no on-screen text or subtitles. The smirk lasts under one second. The foreman does not fall in SHOT 1. Nobody lifts Kana by the shoulders. Loader 1 does not fly through the air, he folds over the cart. In the osoto-gari he falls straight backward onto his back, a single fall, no flip, no spin, no flying; she never lifts him or throws him over her head, she only sweeps his leg. He stays on his back until SHOT 8. No blood before SHOT 5, no gore, no heavy bleeding.
+
+## 2026-11-29（1）
+
+### 天台时间停止（25 秒）
+
+- **工具**：Seedance 2.5 · **时长**：25 秒
+- **作者**：@Mavern_0x · [原帖](https://x.com/Mavern_0x/status/2126724827922723014)
+- **按日归档**：[by-date/2026-11-29.md](../by-date/2026-11-29.md)
+- **概要**：暴雨夜的摩天楼停机坪，白衣少女用三次时间停止以一敌五，却在最后发现指挥官的倒计时更长。25 秒动作短片，需上传女主角外观参考图。
+
+> FORMAT: 25 seconds, 9:16 vertical, photorealistic live-action superhero action thriller, multi-shot edit with continuous segments, night rooftop in heavy rain.
+> 
+> CINEMATIC QUALITY (every shot):
+> Real live-action footage from a top-budget feature film, indistinguishable from a real camera shoot, never AI-generated, CGI-plastic or animated. ARRI Alexa 65, sharp high-end primes, Greig Fraser style: motivated natural light, soft realistic shadows, true exposure, deep detailed blacks, no blown highlights. 24 fps, natural 180-degree shutter motion blur. Razor-sharp focus, crisp micro-contrast, visible skin pores and surface texture. Subtle stable film grain. Slightly muted real-world grade, accurate skin tones. Consistent from first to last frame, no flicker, morphing, warping or shimmer.
+> 
+> REFERENCES:
+> Image 1 - Hikari's appearance: face, platinum bob with bangs, makeup, white corset top, pleated mini skirt, white patent ankle boots, black choker with round glowing watch pendant, hoop earrings, bracelet. Keep her identical in every shot. Appearance and mood only; the railing in the photo does not exist, the helipad has no railing.
+> 
+> REALISM & MOTION:
+> Every body has real weight: feet plant on wet concrete with splash, weight shifts through hips before strikes, knees absorb landings. Soaked clothes lag and settle, wet hair sticks to cheekbones. Mercenaries move heavy in armor, rifles two-handed, each man has exactly two arms. Time-freeze rule: raindrops hang as sharp glass beads, sparks and muzzle flashes hold still, world shifts slightly to cold blue, only Hikari moves (plus the commander's vapor); drops she walks through burst into fine spray; when time resumes all drops fall at once. Frozen time is a power effect, not slow motion. Bullets are small brass rounds with a spinning point and thin trail in rain. Blood minimal and realistic.
+> 
+> CHARACTERS:
+> Hikari (Image 1): adult woman, 18, 165 cm, athletic, rain beaded on skin, grey-blue eyes, silver eyeliner wings, wet platinum chin-length bob with thick bangs. White satin corset top, pearl pleated mini skirt with left side slit, white patent ankle boots with 7 cm heels, thin silver bracelet on right wrist. Pendant: round 3 cm watch with 3 glowing blue segments on the rim; during a stop the second hand twitches and freezes; after each stop one segment goes dark. She is the only white figure on the black rooftop.
+> Mercenaries, all 25-35 cm taller and twice as wide as her, black tactical uniforms, armor vests, assault rifles, helmets with red side lamps: M1 no helmet, shaved head, neck tattoo; M2 white tape strip across helmet; M3, M4, M5 standard, told apart by position.
+> Commander: 2 m, thin, upright, long black leather coat to the knees, gloves, matte black respirator mask with two round side valves that release vapor on exhale, pistol in right hand. Under the mask a pale face around 25, thin white scar across the lips, calm dark eyes. Neck pendant identical to hers but with 10 red segments.
+> 
+> ENVIRONMENT & SCENE MAP:
+> Helipad on an 80-story skyscraper, night, heavy rain, low clouds lit pink-blue by the neon city 300 m below. Wet dark concrete circle 20 m wide, yellow H, white markings, no railing, only a 15 cm curb, then the drop. Camera on the south looking north: west is frame left, east frame right, north is depth. Hikari starts 1.5 m from the west edge, drop behind her left. Five mercenaries in a semicircle 8 m east, commander 12 m away behind them. Steel lattice antenna mast 6 m tall, 3 m north of her. Floodlight on a tripod 5 m south of her, near camera right. Light: cold white floodlight on Hikari (brightest element), neon glow from below, red helmet lamps, blue pendant glow. The threat always comes from the east (frame right); she always faces right toward it and never moves left toward the drop.
+> 
+> TIMELINE:
+> 0.00-0.25s: Waist-up shot, eye level, 1.5 m south-right of her. Hikari center frame, body 3/4 right, facing the threat, weight on left foot, looking at off-screen M1 who just fired from 8 m east. A brass bullet enters from the right at eye height, trail through rain, aimed at her forehead. Speed ramp down.
+> 0.25-0.50s: Facing right, sharp inhale, chest rises, lips press. Stop 1: world freezes, drops hang, bullet stops 5 cm from her forehead, pendant hand stops.
+> 0.50-0.75s: Only she moves: facing the frozen bullet, she tilts her head 10 cm left, eyes slide to it, cold half-smile. Camera orbits right to left 30 degrees, frozen drops pass the lens.
+> 0.75-1.00s: She exhales, time resumes. The bullet passes 3 cm from her right temple, clips the tip of one bang strand, cut hairs lift, bullet flies left over the city. Drops fall at once. Her feet stay planted.
+> 1.0-2.0s: Hard cut. She bends, coughing, gasping, wet bangs over her eyes, face still turned right. Push-in on pendant: first segment goes dark, two remain. Back to face.
+> 2.0-3.0s: Low angle push-in. She straightens, sweeps bangs off her forehead with the back of her right hand, gives the camera a quick cold look, half-smile, lightly bites her lower lip, eyes snap right to the threat. Floodlight backlight. Whip pan right.
+> 3.0-4.0s: Wide 35mm, slow crane up. Small white Hikari at the left edge facing right, city drop behind her; five mercenaries advance from the right through puddles from 8 to 6 m, red lamps glowing; commander motionless behind them.
+> 4.0-5.0s: Commander, 12 m east, slowly raises his gloved left hand, vapor hisses from the valves. The five shoulder rifles toward her. Insert: her eyes, still facing right, flick to the mast 3 m north.
+> 5.0-6.0s: She runs 3 fast steps north (into depth) to the mast, side-on, face turned right toward the shooters, across the line of fire, not toward the drop. They fire from the right, bullets spark off concrete half a meter behind her heels. Handheld side tracking.
+> 6.00-6.50s: Right foot pushes off concrete, left heel plants on the lattice at 0.6 m, arms wide; right foot steps at 1.4 m, body nearly horizontal. Every step visibly contacts steel. Threat stays on her right.
+> 6.50-7.00s: Two-foot push off the mast east toward the threat, body arcs right, rotation begins, skirt fans open. At 1.8 m height she flies at M1, who runs at her from 2.5 m on her right. She faces him. Low camera from the south.
+> 7.00-7.25s: In the air she spins 360 degrees counterclockwise, right hip drives, right leg sweeps right to left at head height. M1, facing her, starts lifting his rifle, too late.
+> 7.25-7.50s: Slow motion. Instep of her right boot hits the left side of M1's jaw: cheek deforms, head snaps to his right, spit and rain spray, a ring of drops bursts outward. Camera shudders.
+> 7.50-7.75s: Normal speed. M1 twists south, flies 2 m and slams back-first into the floodlight tripod; it topples, the light hits concrete with sparks, beam now angled up into the rain.
+> 7.75-8.00s: She lands on both feet into a crouch near the helipad center, left palm on concrete, facing right. M1 lies by the light, red scrape on left cheekbone, blood at mouth corner, stays down.
+> 8.0-9.0s: M2 fires from 5 m on her right. She launches forward right toward him into a slide on her right hip, left leg extended, torso back, eyes on him; the burst passes over at chest height, spray fans behind her. Ground-level camera, she slides toward lens.
+> 9.0-10.0s: Facing M2, her left leg sweeps his ankles, he falls back; she rises to her right knee and drives her right palm heel up into his nose. Head snaps back, short nosebleed, he lands hard on his back, rifle skids away right. Thin scratch appears on her left cheekbone. Shake on impact. Whip pan right.
+> 10.0-11.0s: M3 high, M4 center, M5 low in a line 5 m to her right, all aiming at her, fingers on triggers. She kneels facing them, inhales sharply. Close insert of her lips holding breath.
+> 11.00-11.25s: TICK, stop 2. Rain hangs as thousands of beads, the fallen beam frozen in drops, three muzzle flashes frozen like fire flowers at the barrels. Pendant hand stops.
+> 11.25-11.50s: She stands and walks fast toward the trio on her right, facing them, through frozen drops that burst on her shoulders and face.
+> 11.50-11.75s: Facing the trio: left hand grips M4's barrel and turns it 40 degrees up toward M3's right shoulder; right hand turns M5's barrel toward M4's thigh; her boot pushes M3's barrel down toward M5's thigh. Fingers wrap barrels only, never their hands.
+> 11.75-12.00s: Still facing the trio, she steps 1 m back west out of the lines of fire, staying more than 8 m from the edge. Deep background right: a faint puff of vapor slowly drifts from the commander's valve in the frozen world. Camera orbits the trio 180 degrees, south to north.
+> 12.0-13.0s: She exhales, three flashes fire at once: M3 hit in right shoulder, spun right; M4 hit in thigh, leg buckles; M5 hit in thigh, drops to a knee then his side. Torn fabric, dark stains, casings ring on concrete, drops fall. Second segment goes dark, one remains. All three drop on one beat. Hard cut.
+> 13.0-14.0s: Close-up: she staggers, hand on chest, coughing, hair messy, scratch on cheek, eyes lift right toward the commander.
+> 14.0-15.0s: Low angle over her shoulder: commander walks from the right toward her past the downed men, coat swaying, 8 to 4 m. She drops onto her right knee in the left foreground, facing him.
+> 15.0-16.0s: He stops 0.5 m to her right and presses the pistol muzzle to her right temple; her head tilts from the pressure, she looks up at him. High shot from his side, drop behind her. Hammer click.
+> 16.0-17.0s: 85mm close-up: raindrop rolls down her cheek, lower lip trembles, fear. Insert: last segment glowing. Slow inhale, gaze turns cold, eyes to his hand on her right.
+> 17.00-17.25s: TICK, stop 3. Rain freezes, pendant hand stops.
+> 17.25-17.75s: Facing him, her left hand grips his right wrist and pushes the muzzle up and right off her temple; her right hand twists the pistol out of his fingers against his thumb; the single pistol is now in her right hand.
+> 17.75-18.00s: She rises face to face with him and presses the muzzle up under his mask into his chin. His arm stays frozen where she moved it. Side two-shot, slow orbit.
+> 18.0-19.0s: Insert: her last segment goes dark, her second hand moves, but the world stays frozen. Her eyes widen. A slow hissing exhale through his valves. He slowly turns his head to her, face to face.
+> 19.0-20.0s: Facing him, she pulls the trigger: flash, the bullet freezes 1 cm from his mask, the casing hangs in the air. Profile detail of barrel, bullet and mask.
+> 20.0-21.0s: Face to face with her, his left hand slowly pulls the respirator down to his neck: pale young face, scar across lips. Insert: his pendant, 9 of 10 red segments lit.
+> 21.0-22.0s: His right index finger flicks the frozen bullet; it rotates and hangs further left. She stands facing him in shock, pistol extended, breathing through parted lips.
+> 22.0-23.0s: He tilts his head, looks at her dark pendant and speaks quietly. Close-up over her shoulder, her pendant soft in lower frame.
+> 23.0-24.0s: Reverse close-up on Hikari facing him, slow push-in: horror turns to anger, lips press together. Hard cut.
+> 24.0-25.0s: Profile two-shot, he right, she left, face to face, drops and bullet between them. He smiles. Drops within 1 m around him start falling slowly, drops around her stay suspended. One more red segment goes dark, 8 remain. Camera pulls back and up to the rooftop and neon city. Cut to black on the final tick.
+> 
+> SLOW MOTION:
+> Only two: speed ramp at 0.00-0.25s into the bullet, and 7.25-7.50s on the kick contact with smooth ramp out. True high-frame-rate look: crisp spray, cheek deformation, pleats, hair. Sound drops in pitch, muffles, snaps back in sync. Stops (0.25-1.00s, 11.00-12.00s, 17.00s to end) are frozen time, not slow motion.
+> 
+> CAMERA:
+> 35mm wides, 50-85mm medium and close, shallow focus on close-ups, anamorphic floodlight flares. Moves per timeline. Hard cuts at 1s, 5s, 12s, 16s, 24s; whip pans at 3s and 10s; reverse angle at 23s; otherwise continuous.
+> 
+> AUDIO, VOICE & MUSIC:
+> Layers: heels in puddles, breathing, cloth and impacts up front; bolts, casings, floodlight crash mid; heavy rain and city hum behind. Each stop: music cuts dead, one loud dry clock TICK, vacuum silence with thin ringing and her heartbeat. Accents: tick, respirator hiss, whip-crack jaw hit, casings on wet concrete, steel ringing under heels on the mast. Her sharp inhales, hoarse coughs, natural breath.
+> Commander: "Three? They gave you only three?" at 22.2s, quiet, faint smirk, almost pity, natural human voice, precise lip sync, music silent.
+> Music: dark orchestral trap hybrid, 140 BPM, deep bass hits, string ostinato, ticking motif. Returns on a bass hit at 1s, tremolo builds 2-3s, accelerates on the run, drop on the kick contact at 7.25s, bass hit at 12s, ticking alone at 13s, low synth drone at 14s, gone at 15s with the hammer click. Low cello and slower ticking from 20s, silent under the line, rising bass drone at 23s, final loud tick at 25s.
+> 
+> CONTINUITY:
+> Hikari: clipped bang strand from 1s, scratch on left cheekbone from 9s, clothes soaked never torn. Pendant: 3, then 2 from 1s, 1 from 12s, 0 from 18s. M1 down by the toppled floodlight from 8s; M2 on his back center-right from 10s, rifle 2 m to his right; M3, M4, M5 down in a line from 12s. Floodlight on its side, beam up, from 8s. Commander unarmed from 17.75s, mask on neck from 20s, pendant 9 then 8 at 24s. World frozen from 17s; only drops around him fall from 24s. Only one pistol.
+> 
+> ANTI-AI:
+> No motion smoothing or frame interpolation, no beauty filter, no waxy or plastic skin, no sharpening halos, no smeared detail in fast motion, no floaty movement, no oversaturation, no fake glow, no game or CGI render look, no compression blur. Slow motion looks like true high-frame-rate capture.
+> 
+> NEGATIVE CONSTRAINTS:
+> No cartoon look, no extra limbs or fingers, no robotic motion, no sliding feet, no frozen faces, no jitter, no objects appearing or vanishing, no repeated hits, no unmotivated slow motion, no synthetic TTS voice, no audio desync, no on-screen text or subtitles. No oversized bullets, no bullet passing through her head, no hovering on the mast, no feet through the lattice, no leg through M1's head, no merging bodies, no hands through weapons, no pose changes of frozen mercenaries except barrels, no duplicated or vanishing pistol, no railing on the helipad, no Hikari moving toward the drop, no face or hair changes except the clipped strand, no prominent vapor at 11-12s, no extra mercenaries.
+> 
+> She never stands with her back to an active threat unless explicitly running away from it; the threat's position stays consistent between shots.

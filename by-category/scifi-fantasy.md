@@ -1,6 +1,6 @@
 # 科幻奇幻
 
-共 34 条。
+共 35 条。
 
 ## 2026-10-24（1）
 
@@ -2174,3 +2174,36 @@
 > A light switch clicks. One by one, the overhead hospital lights come on. The patient is alone. Close on his face. His eyes open and he draws a sudden, deep breath. His chest rises beneath the sheet. His fingers tighten around the fabric. The last thing we hear is the steady beeping of the heart monitor.
 > Sound design
 > Begin with the hum of the ventilation system and the widely spaced beeps of the monitor. A low rumble accompanies the demon’s movements. Each wingbeat carries the rustle of heavy feathers. Deep orchestral bass builds through the fight, then cuts out the instant the demon dissolves. Let the click of the light switch and the sharp intake of breath come through clearly.
+
+## 2026-11-29（1）
+
+### ⭐ 迷失弓箭手与白鹿精灵（30 秒）
+
+- **工具**：Seedance 2.5 · **时长**：30 秒
+- **作者**：@LudovicCreator · [原帖](https://x.com/LudovicCreator/status/2126753081966649748)
+- **按日归档**：[by-date/2026-11-29.md](../by-date/2026-11-29.md)
+- **概要**：薄雾古林的黎明，迷路的年轻弓箭手遇见与树同高的白色鹿灵，放下弓箭伸手触碰，银光让整座森林重新苏醒。30 秒神话初遇，无需参考图。
+
+> [Global Setting] 30-second mythic first-contact scene, 16:9, 4K, photoreal, cinematic. A misty ancient forest at dawn: towering moss-covered trees as wide as houses, ferns, small white wildflowers, roots covered in moss, thick silver fog drifting between the trunks. Soft silver-blue dawn light. Slow-motion pollen and dust floating in the light. Fragile, majestic, unforgettable. No dialogue, no text on screen.
+> 
+> [Characters]
+> THE ARCHER: a young woman around 18, long dark-blonde braided hair, a worn green hooded cloak, leather bracers, a wooden bow in her hand and a quiver on her back. Lost, tired, brave.
+> THE STAG SPIRIT: an enormous white stag, as tall as the trees, with soft glowing white fur, huge branching antlers that glow with silver light like moonlit branches, and calm, deep, glowing pale-blue eyes. Moves very slowly, silently, with ancient grace.
+> 
+> [0–4s] Wide shot. The archer stands alone between the giant trees, small in the frame, looking around, lost. Silence. Fog drifts.
+> 
+> [4–10s] The environment reacts before anything appears: a flock of birds suddenly explodes from the branches above, leaves begin to tremble, the small white flowers around her feet slowly close. The fog curls and parts around invisible hooves on the ground. The archer slowly raises her bow, an arrow nocked, her hands shaking.
+> 
+> [10–16s] Low-angle slow push-in on the archer's face, wide-eyed, holding her breath, the bow trembling. Behind her, out of focus, an enormous white shape begins to emerge from the fog.
+> 
+> [16–21s] The vast reveal: the camera rises and pulls back. The white stag spirit stands before her, immense, its glowing antlered face filling the entire background above her, silver light pouring through the mist around it. Total silence. Slow-motion pollen in the air.
+> 
+> [21–26s] The archer slowly lowers her bow and lets it fall softly onto the moss. She steps forward and slowly reaches out one open hand. The giant stag lowers its enormous head toward her until the tip of its glowing muzzle is just above her small hand.
+> 
+> [26–30s] The muzzle gently touches her palm. At that touch, a soft wave of silver light spreads out across the whole forest: the closed flowers open again, the moss glows, the fog shimmers. Sound returns: birdsong, wind in the leaves. Hold on her hand against the stag's glowing face.
+> 
+> [Camera] Slow and majestic: a wide shot, a low-angle push-in on the archer, a large rising reveal of the stag, then a gentle close two-shot on the touch. No cuts, no shaky cam.
+> 
+> [Audio] Soft forest ambience, then birds bursting from the trees, rustling leaves, then a deep epic silence with only her breathing and the faint creak of the bow. On the touch, a gentle swelling choir and strings, and the forest sounds returning: birdsong and wind.
+> 
+> [Consistency] Same archer, same stag spirit. The stag stays enormous compared to her. Gentle, calm movements, no aggression. Silver dawn light throughout.

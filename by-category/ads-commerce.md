@@ -1,6 +1,6 @@
 # 广告带货
 
-共 24 条。
+共 25 条。
 
 ## 2026-10-24（1）
 
@@ -1365,3 +1365,14 @@
 > - Subtle plate and spoon sounds.
 > 
 > IMPORTANT: Maintain consistent character designs throughout the video. Keep the bread and strawberry jam jar cute, expressive, and visually identical in every shot. Use smooth transitions, realistic physics, detailed textures, and professional cinematic animation.
+
+## 2026-11-29（1）
+
+### 沙漠皮卡广告（15 秒）
+
+- **工具**：MAGI-2 · **时长**：15 秒
+- **作者**：@shikoba_86 · [原帖](https://x.com/shikoba_86/status/2126727124916584781)
+- **按日归档**：[by-date/2026-11-29.md](../by-date/2026-11-29.md)
+- **概要**：仿 35mm 胶片的沙漠日落皮卡广告：油门、扬沙、飞越沙丘、漂移入镜，硬切快剪，只有引擎与风声，无音乐无商标。
+
+> 15 seconds. Live-action car commercial, shot on 35mm film, desaturated, natural grain, not over-graded. Fast edit, hard cuts every 1–2 seconds. A sand-coloured pickup truck in the desert at sunset. Quick cuts: a boot slamming the accelerator; the rear wheels spinning and throwing sand; the truck jumping a dune crest, all four wheels in the air; a hard landing, suspension compressing; a drift through a wide bend, a wall of dust hitting the lens; the truck sliding to a stop on top of a dune, dust rolling past it into the sunset. Low, close, handheld shots, real speed, motion blur. Exactly one car. Sound: engine roaring, sand spraying, a heavy landing thud, wind. No music. No logos, no badges, no readable plates.
