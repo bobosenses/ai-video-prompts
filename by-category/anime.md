@@ -1,6 +1,6 @@
 # 动漫
 
-共 20 条。
+共 21 条。
 
 ## 2026-10-25（2）
 
@@ -1311,3 +1311,32 @@
 > Frame rule: Japanese TV hand-drawn animation, limited animation on threes, lines move in skipped frames, no CG smooth interpolation, no smooth motion.
 > 
 > Style anchor: Japanese TV anime look, key-animation aesthetic, limited animation on threes, motion with skipped frames, visible jumps between frames, low frame rate hand-drawn feel, no fluid motion, keep the skipped-frame feel, rough hand-drawn lines, uneven ink, outline weight that changes sharply, lines that suddenly thicken at joints and hair tips, sketch lines and overlapping lines left in on purpose, raw pencil-sketch strokes, shaky broken lines left unpolished, flat cel color mixed with hatched shadows, cross-hatching around the eyes and jaw, hard-edged shadow shapes, stacked ink lines in the darks.
+
+## 2026-11-30（1）
+
+### ⭐ 两个小巫师（30 秒）
+
+- **工具**：MAGI-2 · **时长**：30 秒
+- **作者**：@LudovicCreator · [原帖](https://x.com/LudovicCreator/status/2127115550522237352)
+- **按日归档**：[by-date/2026-11-30.md](../by-date/2026-11-30.md)
+- **概要**：魔法学院庭院里，自称最强的小男孩把帽子变成一只鸡，被小女孩用小魔杖倒吊起来，最后两人一起向天空施法洒下彩屑。30 秒 3D 动漫喜剧，无需参考图。
+
+> [Global Setting] The courtyard of an old stone magic academy at dusk: mossy stone arches, floating candles, a crooked tower, potted glowing mushrooms, a purple-orange sky with the first stars. 3D stylized anime aesthetic: rounded appealing characters, exaggerated expressive proportions, big sparkly eyes, comedic animation style. 30 seconds, 16:9. Dialogue in English. No subtitles, no readable text on screen. No logos, no school crests.
+> 
+> [Character 1 — Boy] Age 8-10, curly blond hair, a deep blue wizard robe much too long for him, a pointed hat that keeps sliding over his eyes, round glasses, holding a giant gnarled wand almost as tall as he is. Overconfident, dramatic, self-proclaimed "greatest wizard in the world."
+> 
+> [Character 2 — Girl] Age 8-10, long red braid, a neat little emerald-green robe that fits perfectly, a small simple silver wand. Calm, focused, quietly amused. Actually talented.
+> 
+> [Opening, 0–5s] Wide shot of the courtyard. The boy raises his giant wand to the sky, hat sliding over his eyes: "Behold! The GREATEST wizard in the world!" The girl, floating a small book in the air beside her, without looking up: "You turned your cat blue yesterday."
+> 
+> [Comedic Chaos, 5–13s] The boy swings his wand dramatically. A tiny spark fizzles, and his own hat turns into a fluffy white chicken that clucks on his head. He tries again: a little rain cloud appears right above him and pours on him only. Soaked, the chicken still on his head, he says: "That was... on purpose."
+> 
+> [Epic Slow-Motion Moment, 13–20s] The boy charges forward with a huge battle cry, wand raised. Slow motion at 40% speed: his robe billowing, the chicken flapping off his head, raindrops hanging in the air. The girl calmly flicks her small wand. The boy gently lifts off the ground and floats upside down in mid-air, robe hanging over his face, sparkles twinkling around him. Return to normal speed.
+> 
+> [Comedic Recovery, 20–25s] Still floating upside down, the boy crosses his arms: "Okay. Teach me that." The girl laughs and lowers him softly to the ground, landing him on his bottom with a soft bounce.
+> 
+> [Final, 25–30s] They stand side by side and point their wands at the sky together. Two beams of light meet above them and burst into a shower of colorful confetti and tiny glowing stars that rain down over the courtyard. They look at each other and burst out laughing, the chicken clucking happily between them. End on their shared laughter under the falling sparkles.
+> 
+> [Consistency] Same two anime children throughout: boy (curly blond hair, oversized blue robe, sliding hat, giant wand), girl (red braid, fitted green robe, small silver wand). Same courtyard at dusk. Soft, playful magic comedy, nobody gets hurt. Boy is goofy and enthusiastic, girl is skilled and amused. Precise lip sync on every line.
+> 
+> [Audio] Evening courtyard ambience, crickets, a soft magical hum from the floating candles, a sad little fizzle, a surprised chicken clucking, a tiny rain cloud pattering, the boy's dramatic battle cry stretching deep in slow motion, a light twinkling chime when he floats, both kids laughing, playful bouncy fantasy music building, then a sparkly celebration chime and warm strings at the end.

@@ -1,6 +1,6 @@
 # 科幻奇幻
 
-共 35 条。
+共 36 条。
 
 ## 2026-10-24（1）
 
@@ -2207,3 +2207,138 @@
 > [Audio] Soft forest ambience, then birds bursting from the trees, rustling leaves, then a deep epic silence with only her breathing and the faint creak of the bow. On the touch, a gentle swelling choir and strings, and the forest sounds returning: birdsong and wind.
 > 
 > [Consistency] Same archer, same stag spirit. The stag stays enormous compared to her. Gentle, calm movements, no aggression. Silver dawn light throughout.
+
+## 2026-11-30（1）
+
+### ⭐ 眨眼的城市（15 秒）
+
+- **工具**：未注明 · **时长**：15 秒
+- **作者**：@DeCat2025 · [原帖](https://x.com/DeCat2025/status/2127146544709374095)
+- **按日归档**：[by-date/2026-11-30.md](../by-date/2026-11-30.md)
+- **概要**：暮色未来都市，巨型机械眼每眨一次，整栋摩天楼就沿轨道横移改道；女快递员必须在变形的街道里把包裹送到对面终端。15 秒科幻惊悚，无需参考图。
+
+> The City That Blinked
+> 
+> Ultra-photorealistic Hollywood science-fiction thriller. A monumental futuristic city at dusk, authentic architectural materials, immense steel structures, atmospheric lighting and realistic physical scale.
+> 
+> ONE female courier wearing a charcoal jacket with amber trim, carrying ONE small black delivery package.
+> 
+> ONE colossal mechanical eye suspended above a city intersection.
+> 
+> ONE enormous rectangular skyscraper mounted on hidden industrial tracks. It can slide sideways across the intersection while remaining perfectly upright.
+> 
+> ONE illuminated delivery terminal on the opposite side of the street.
+> 
+> IMPORTANT VISUAL RULE:
+> Every time the mechanical eye closes, the skyscraper physically slides sideways to a different position.
+> 
+> The building must be SEEN MOVING during the blink, not merely shown in a different position afterward.
+> 
+> Keep the mechanical eye and the moving skyscraper visible together during both transformations.
+> 
+> SHOT 1 | 0-2s | LOW FORWARD STREET TRACKING
+> The courier runs toward a glowing red delivery terminal across a wide city intersection.
+> 
+> A clear open street separates her from the destination.
+> 
+> High above, the colossal mechanical eye watches the city.
+> 
+> The enormous skyscraper stands on the LEFT side of the open intersection.
+> 
+> SHOT 2 | 2-5s | LOCKED WIDE THREE-QUARTER INTERSECTION ANGLE
+> The giant mechanical eye begins closing.
+> 
+> AT THE SAME MOMENT, the skyscraper on the LEFT slides horizontally RIGHT across the street.
+> 
+> Its massive foundations grind along steel tracks. Pavement shakes. Dust rises around the moving base.
+> 
+> The building visibly crosses the empty intersection, completely blocking the courier's route.
+> 
+> The eye opens. The building stops.
+> 
+> Hold briefly to establish the new blocked street.
+> 
+> SHOT 3 | 5-7s | GROUND-LEVEL COURIER ANGLE
+> The courier stops directly in front of the enormous building now blocking the intersection.
+> 
+> She looks toward the unreachable red delivery terminal visible through a narrow gap beyond its edge.
+> 
+> The mechanical eye above begins closing again.
+> 
+> The courier notices the building's giant sliding tracks and prepares to run through the opening that will appear.
+> 
+> SHOT 4 | 7-10s | LOCKED WIDE THREE-QUARTER INTERSECTION ANGLE
+> RETURN TO THE EXACT SAME CAMERA POSITION AS SHOT 2.
+> 
+> The mechanical eye closes for its second blink.
+> 
+> The enormous skyscraper visibly slides LEFT, reversing its previous movement.
+> 
+> Its foundations scrape across the intersection as the building slowly clears the street.
+> 
+> The delivery terminal becomes completely visible again.
+> 
+> The courier runs forward through the widening opening.
+> 
+> The eye opens. The skyscraper stops on the LEFT.
+> 
+> SHOT 5 | 10-13s | LOW LATERAL RUNNING ANGLE
+> The courier sprints through the reopened intersection.
+> 
+> She reaches the illuminated red delivery terminal and pushes the black package firmly into its delivery slot.
+> 
+> The package disappears inside the terminal.
+> 
+> The terminal changes from RED to GREEN.
+> 
+> The delivery is complete.
+> 
+> SHOT 6 | 13-15s | LOCKED CINEMATIC FINAL FRAME
+> A powerful low-angle composition shows the courier standing beside the GREEN delivery terminal.
+> 
+> Behind her, the enormous skyscraper remains on the LEFT, leaving the intersection open.
+> 
+> Above the skyline, the gigantic mechanical eye remains OPEN and motionless.
+> 
+> The courier looks up at the eye with exhausted relief.
+> 
+> FINAL FRAME:
+> The successful delivery is clearly visible.
+> The enormous building remains in its final position.
+> The eye is fully open.
+> The city is completely still.
+> 
+> HOLD THIS EXACT FINAL COMPOSITION FROM 13 TO 15 SECONDS.
+> 
+> No further movement, no third blink, no camera drift, no zoom-out and no cut to black.
+> 
+> PHYSICAL CONTINUITY:
+> Exactly TWO mechanical-eye blinks.
+> 
+> FIRST BLINK:
+> Skyscraper moves LEFT TO RIGHT, visibly blocking the street.
+> 
+> SECOND BLINK:
+> The SAME skyscraper moves RIGHT TO LEFT, visibly reopening the street.
+> 
+> Both movements occur while the eye is visibly closing or closed.
+> 
+> The eye and moving building share the frame during each movement.
+> 
+> Both transformations are continuous visible mechanical actions, never instant scene replacements.
+> 
+> The building remains upright, slides along its foundations and maintains the same architecture and proportions.
+> 
+> CINEMATIC STYLE:
+> Premium Hollywood live-action realism.
+> Massive practical-looking architecture, enormous mechanical weight, steel grinding, realistic structural movement and deep atmospheric perspective.
+> 
+> The visual spectacle comes from an entire skyscraper physically moving across a recognizable street.
+> 
+> AUDIO:
+> Heavy mechanical eyelids, colossal building foundations grinding along rails, pavement vibration, rushing footsteps and one crisp electronic delivery confirmation.
+> 
+> No music, dialogue or narration.
+> 
+> RESTRICTIONS:
+> No instant building teleportation, invisible transformations, additional moving skyscrapers, rotating city blocks, random geometry changes, extra couriers, duplicate packages, video-game graphics, toy-like architecture, explosions, zoom-out, camera drift, famous faces or public-figure likenesses.

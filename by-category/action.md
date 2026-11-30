@@ -1,6 +1,6 @@
 # 动作
 
-共 35 条。
+共 36 条。
 
 ## 2026-10-24（1）
 
@@ -2441,3 +2441,14 @@
 > No cartoon look, no extra limbs or fingers, no robotic motion, no sliding feet, no frozen faces, no jitter, no objects appearing or vanishing, no repeated hits, no unmotivated slow motion, no synthetic TTS voice, no audio desync, no on-screen text or subtitles. No oversized bullets, no bullet passing through her head, no hovering on the mast, no feet through the lattice, no leg through M1's head, no merging bodies, no hands through weapons, no pose changes of frozen mercenaries except barrels, no duplicated or vanishing pistol, no railing on the helipad, no Hikari moving toward the drop, no face or hair changes except the clipped strand, no prominent vapor at 11-12s, no extra mercenaries.
 > 
 > She never stands with her back to an active threat unless explicitly running away from it; the threat's position stays consistent between shots.
+
+## 2026-11-30（1）
+
+### 赛博修女枪斗（15 秒）
+
+- **工具**：Seedance 2.5 · **时长**：15 秒
+- **作者**：@CharaspowerAI · [原帖](https://x.com/CharaspowerAI/status/2127070102939951273)
+- **按日归档**：[by-date/2026-11-30.md](../by-date/2026-11-30.md)
+- **概要**：紫发赛博修女冲进改造成数据中心的大教堂，枪斗击退堕落安卓圣徒，再与祭坛后展开的机械天使对轰。15 秒科幻作画动作，无需参考图。
+
+> An adult violet-haired cyber-nun with a voluptuous combat silhouette, black-and-white armored habit, glowing cross-shaped visor and twin energy pistols enters a cathedral converted into a data center while corrupted android saints descend from the rafters, she slides beneath gunfire, ricochets shots through stained glass, wall-runs up a pillar, kicks one android into another and combines both pistols into a long energy cannon while a gigantic mechanical angel unfolds from behind the altar; the angel fills the entire nave with rotating blades and laser halos, forcing her to sprint straight toward it through the gaps, leap onto the altar and fire while being dragged forward by the cannon recoil, techno-gothic cathedral filled with cables, holographic prayers, servers and broken statues, ultra-premium sci-fi anime, stylish gun-fu sakuga, rapid symmetrical compositions breaking into chaotic handheld-style movement, red stained-glass light mixed with cold white digital glow, sparks, feathers, smoke and holographic fragments, ending with the cannon beam piercing the angel’s halo and splitting the entire machine vertically as every stained-glass window behind it explodes outward in a wave of colored light.
