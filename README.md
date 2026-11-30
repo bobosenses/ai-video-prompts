@@ -7,7 +7,7 @@
 - **原文照录**：每条提示词尽量保留作者原文（多为英文），未擅自改写。
 - **自动换行**：正文用 Markdown 引用块（`>`）展示，便于阅读与复制，不使用会禁止换行的代码块。
 - **来源**：每条均附带 X 原帖链接；版权与使用权归原作者。
-- **收录范围**：应用内「今日 AI 视频提示词」页面（约 2026-10-24 至 2026-11-29）。
+- **收录范围**：应用内「今日 AI 视频提示词」页面（约 2026-10-24 至 2026-11-30）。
 - **备注**：极少数条目因原帖不可公开访问，仅保留元数据与链接，正文待补录。
 
 ## 目录结构
@@ -58,16 +58,17 @@ index.json              # 机器可读索引
 - `2026-11-27`：6 条
 - `2026-11-28`：6 条
 - `2026-11-29`：5 条
+- `2026-11-30`：5 条
 
-**合计：182 条**（按来源 URL 去重）
+**合计：187 条**（按来源 URL 去重）
 
 ## 分类
 
-- [创意趣味](by-category/creative.md)（52）
-- [科幻奇幻](by-category/scifi-fantasy.md)（35）
-- [动作](by-category/action.md)（35）
-- [动漫](by-category/anime.md)（20）
-- [广告带货](by-category/ads-commerce.md)（25）
+- [创意趣味](by-category/creative.md)（53）
+- [科幻奇幻](by-category/scifi-fantasy.md)（36）
+- [动作](by-category/action.md)（36）
+- [动漫](by-category/anime.md)（21）
+- [广告带货](by-category/ads-commerce.md)（26）
 - [教程知识](by-category/tutorial.md)（0）
 - [纪实公益](by-category/documentary.md)（15）
 

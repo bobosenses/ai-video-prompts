@@ -1,6 +1,6 @@
 # 广告带货
 
-共 25 条。
+共 26 条。
 
 ## 2026-10-24（1）
 
@@ -1376,3 +1376,63 @@
 - **概要**：仿 35mm 胶片的沙漠日落皮卡广告：油门、扬沙、飞越沙丘、漂移入镜，硬切快剪，只有引擎与风声，无音乐无商标。
 
 > 15 seconds. Live-action car commercial, shot on 35mm film, desaturated, natural grain, not over-graded. Fast edit, hard cuts every 1–2 seconds. A sand-coloured pickup truck in the desert at sunset. Quick cuts: a boot slamming the accelerator; the rear wheels spinning and throwing sand; the truck jumping a dune crest, all four wheels in the air; a hard landing, suspension compressing; a drift through a wide bend, a wall of dust hitting the lens; the truck sliding to a stop on top of a dune, dust rolling past it into the sunset. Low, close, handheld shots, real speed, motion blur. Exactly one car. Sound: engine roaring, sand spraying, a heavy landing thud, wind. No music. No logos, no badges, no readable plates.
+
+## 2026-11-30（1）
+
+### 奢侈护肤广告（15 秒）
+
+- **工具**：未注明 · **时长**：15 秒
+- **作者**：@TRTTECH227 · [原帖](https://x.com/TRTTECH227/status/2127052987810140378)
+- **按日归档**：[by-date/2026-11-30.md](../by-date/2026-11-30.md)
+- **概要**：竖屏奢侈护肤广告：浅绿色芦荟泵瓶从暗处进入暖金聚光，宏观质感与浅景深硬切快剪，巧克力棕与琥珀调，以静奢收束。15 秒美妆广告。
+
+> Create a premium luxury skincare commercial in vertical 9:16 format. Ultra-realistic beauty cinematography, high-end editorial fashion photography blended with cinematic product videography. Warm dark chocolate-brown to deep amber gradient environment with black accents and subtle baby-pink highlights. Dramatic soft spotlighting, rich shadows, shallow depth of field, creamy bokeh, glossy skin textures, luxury reflections, and sophisticated Korean-Western beauty advertising aesthetics. Smooth cinematic camera movements mixed with elegant hard cuts. Every shot must follow the sequence exactly as described below.
+> 
+> **SCENE 1 (0:00–0:02) — PRODUCT EMERGES**
+> Extreme macro shot of a glossy light-green aloe-vera pump bottle emerging slowly from deep darkness into a warm golden spotlight. Camera performs a slow push-in. Premium reflections travel across the bottle surface. Subtle fish-eye distortion appears around frame edges. Background remains deep amber and chocolate-brown with luxurious shadows.
+> 
+> **SCENE 2 (0:02–0:03) — LUXURY REVEAL**
+> Clean cut. Bottle rotates slowly on a reflective surface. Camera slides elegantly around the product. Golden highlights reveal premium materials and sophisticated packaging. Shallow depth of field creates dreamy bokeh in the background.
+> 
+> **SCENE 3 (0:03–0:05) — FIRST TOUCH**
+> Clean cut. Close-up of a beautiful 24-year-old blonde woman. She gently presses the pump. Thick white cream slowly dispenses into her palm. Macro lens captures creamy texture and glossy reflections. Focus alternates between bottle nozzle and cream. Fish-eye distortion subtly enhances immersion.
+> 
+> **SCENE 4 (0:05–0:07) — SILK APPLICATION**
+> Clean cut. Intimate beauty close-up. The model slowly applies cream across her forehead, cheeks, and jawline using graceful luxurious movements. Camera floats around her face. Cream glides across luminous skin. Golden highlights accentuate moisture and texture.
+> 
+> Soft dialogue:
+> "This feels like silk on my skin..."
+> 
+> **SCENE 5 (0:07–0:08) — GLOW TRANSFORMATION**
+> Clean cut. Extreme beauty close-up. Cream fully absorbs into the skin. Camera slowly pushes toward her eyes. Skin appears visibly radiant, dewy, youthful, and luminous. Soft bloom effect enhances the healthy glow while preserving realistic pores and texture.
+> 
+> **SCENE 6 (0:08–0:10) — PRODUCT RITUAL**
+> Clean cut. Elegant tabletop luxury composition featuring three products:
+> 
+> * b-Straighten PREP WASH
+> * b-Smooth
+> * STEP 3 POST TREATMENT
+> 
+> Camera performs a slow cinematic slide across the lineup. Rich amber lighting reveals glossy packaging details. Sophisticated luxury atmosphere.
+> 
+> **SCENE 7 (0:10–0:11) — SENSORY TEXTURE**
+> Clean cut. Extreme macro slow-motion shot of creamy liquid pouring and stretching elegantly. Thick luxurious viscosity forms smooth folds and droplets. Warm reflections shimmer across the cream. Subtle fish-eye distortion emphasizes fluid movement.
+> 
+> **SCENE 8 (0:11–0:13) — EMPOWERED BEAUTY**
+> Clean cut. Hero medium shot of the blonde model wearing a delicate baby-pink luxury dress. She holds the product collection confidently. Slight low-angle framing creates empowerment. Wet-look slick bun catches soft golden highlights. Camera slowly pushes inward as she looks directly into the lens.
+> 
+> Soft dialogue:
+> "My skin has never felt this alive."
+> 
+> **SCENE 9 (0:13–0:15) — FINAL HERO FRAME**
+> Clean cut. Full product range arranged symmetrically in the foreground on a luxury reflective surface. Model stands softly out of focus in the background. Camera performs a final slow push-in. Warm spotlight creates elegant reflections and premium depth. Quiet luxury mood. Sophisticated beauty campaign finish.
+> 
+> CINEMATIC REQUIREMENTS
+> 
+> * Ultra-realistic beauty photography
+> * Premium luxury skincare advertising
+> * Warm chocolate-brown and deep amber color grading
+> * Baby-pink accent tones
+> * Glossy skin and product reflections
+> * Strong shallow depth of field
+> * Macro lens details throughout
